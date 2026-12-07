@@ -1,0 +1,7 @@
+module	vermagic	srcversion
+lib/modules/adsp_loader_dlkm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	
+lib/modules/apr_dlkm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	
+lib/modules/msm_drm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	
+lib/modules/q6_notifier_dlkm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	
+lib/modules/q6_pdr_dlkm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	
+lib/modules/snd_event_dlkm.ko	5.4.302-qgki-gd045affd2075 SMP preempt mod_unload modversions aarch64	

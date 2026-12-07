@@ -1,0 +1,33 @@
+# 构建产物
+/out/
+/boot_new.img
+/boot_rooted.img
+/build.log
+
+# 大文件:源码与镜像模板
+/src/*.tar.gz
+/src/kernel_src.tmp/
+/boot/
+
+# kABI 参照(体积大,可由 make refsymvers 复现)
+/config/los_stock_Module.symvers
+
+# 临时
+*.o
+*.ko
+*.mod
+.tmp_*
+
+# 镜像与产物(可由 build.sh 复现,且超 GitHub 单文件限制)
+*.img
+out-stock/
+/out.log
+/out-stock.log
+/build-*.log
+
+# 中间物
+/cache/
+/config/los_ramdisk.cpio
+
+__pycache__/
+*.pyc
